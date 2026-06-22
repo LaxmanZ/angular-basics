@@ -1,0 +1,20 @@
+h1 {
+  color: tomato;
+}
+
+h2 {
+  color: brown;
+}
+
+.heading-text {
+  background-color: red;
+  padding: 10px;
+  color: white;
+}
+
+.button-click {
+  padding: 10px;
+  border-radius: 10px;
+  border: green 1px solid;
+  background-color: tomato;
+}
